@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<company xmlns:emp="http://example.com/employee">
+    
+    <emp:employee id="101">
+        <emp:name>Harish</emp:name>
+        <emp:age>25</emp:age>
+        <emp:position>Developer</emp:position>
+        <emp:salary>50000</emp:salary>
+    </emp:employee>
+
+</company>

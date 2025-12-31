@@ -1,0 +1,20 @@
+<company pincode="123456">
+	<employee id="1">
+		<name>Harish kumar</name>
+		<age>23</age>
+		<position>software programmer Trainee</position>
+		<salary>28000</salary>
+	</employee>
+	<employee id="2">
+		<name>Kunal dixit</name>
+		<age>24</age>
+		<position>software programmer</position>
+		<salary>30000</salary>
+	</employee>
+	<employee id="3">
+		<name>Priyanshu</name>
+		<age>25</age>
+		<position>Project manager</position>
+		<salary>55000</salary>
+	</employee>
+</company>

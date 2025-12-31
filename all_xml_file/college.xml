@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<college>
+	<staff id="S-101" dep_name="Admin">
+		<employee id="101-01" name="Priyanshu"></employee>
+		<employee id="101-02" name="Kunal"></employee>
+		<employee id="101-03" name="Vikas"></employee>
+		<salary id="101-sal">
+			<basic>20000</basic>
+			<special-allowance>50000</special-allowance>
+			<medical>10000</medical>
+			<provident-fund>10000</provident-fund>
+		</salary>
+	</staff>
+	<staff id="S-103" dep_name="HR">
+		<employee id="102-01" name="Deepak"></employee>
+		<employee id="102-02" name="Shivam"></employee>
+		<employee id="102-03" name="Nishant"></employee>
+		<salary id="102-sal">
+			<basic>25000</basic>
+			<special-allowance>60000</special-allowance>
+			<medical>10000</medical>
+			<provident-fund>12000</provident-fund>
+		</salary>
+	</staff>
+	<staff id="S-103" dep_name="IT">
+		<employee id="103-01" name="Prince"></employee>
+		<employee id="103-02" name="Harish"></employee>
+		<employee id="103-03" name="Manish"></employee>
+		<salary id="103-sal">
+			<basic>40000</basic>
+			<special-allowance>30000</special-allowance>
+			<medical>20000</medical>
+			<provident-fund>10000</provident-fund>
+		</salary>
+	</staff>
+</college>

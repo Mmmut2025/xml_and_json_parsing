@@ -1,0 +1,37 @@
+[
+	{
+		"id": 1,
+		"name": "Kunal Dixit",
+		"age": 24,
+		"address": {
+			"hno": 172,
+			"street": "Maharana Pratap Nagar, Etah",
+			"city": "Etah",
+			"state": "Uttar Pradesh"
+		},
+		"cities": [
+			"Etah",
+			"Kota",
+			"Gurugram",
+			"Delhi",
+			"Bhopal"
+		]
+	},
+	
+	{
+		"id": 2,
+		"name": "Priyanshu Singh",
+		"age": 25,
+		"address": {
+			"hno": 182,
+			"street": "Near GTB Nagar",
+			"city": "Delhi",
+			"state": "Delhi"
+		},
+		"cities": [
+			"Gurugram",
+			"Delhi",
+			"Bhopal"
+		]
+	}
+]
